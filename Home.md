@@ -2,7 +2,7 @@
 **KeTinyPlugin**是一款运行在IntelliJ ide中的插件，使用**TinyPng**服务对图片进行压缩。
 
   TinyPng是一款图片压缩工具，压缩率能达到 50% 以上，图片在压缩之前和之后几乎看不出差别。
-在设计师中比较流行。不了解的同学可以去官网了解一下。[Tinyhttps://tinypng.com/](Tinyhttps://tinypng.com/)
+在设计师中比较流行。不了解的同学可以去官网了解一下。[https://tinypng.com/](Tinyhttps://tinypng.com/)
 
 
 ### 2、功能介绍
