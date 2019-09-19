@@ -18,3 +18,9 @@ Tools -> Choose images to compress 选择图片，便可以进行压缩
 保证图片的正常压缩。
 
 ![image.png](https://upload-images.jianshu.io/upload_images/1728184-54a1a1965f6b1397.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+### Fix bug
+* 1.1.0完成图片压缩基本功能
+* 1.2.0修复默认apiKey无效之后，无法压缩图片的bug
+
+
